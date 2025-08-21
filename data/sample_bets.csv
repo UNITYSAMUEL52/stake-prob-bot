@@ -1,0 +1,6 @@
+timestamp,game,outcome,bet_size,payout,net,notes
+2025-08-01 12:01:00,dice,win,1.00,1.95,0.95,over 49.5
+2025-08-01 12:02:30,dice,loss,1.00,0.00,-1.00,over 49.5
+2025-08-01 12:03:10,roulette,win,0.50,1.00,0.50,red
+2025-08-01 12:05:40,crash,loss,0.25,0.00,-0.25,cashed @1.4
+2025-08-01 12:07:22,plinko,win,0.20,0.40,0.20,16 rows
